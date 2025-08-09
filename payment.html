@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make Payment - Student Portal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="portal.css">
+</head>
+<body>
+    <div class="portal-container">
+        <!-- Sidebar -->
+        <aside class="portal-sidebar">
+            <div class="sidebar-header">
+                <img src="logo.jpg" alt="College Icon">
+                <h3>Student Portal</h3>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <ul>
+                    <li>
+                        <a href="portal.html">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="profile.html">
+                            <i class="fas fa-user"></i>
+                            <span>My Profile</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="courses.html">
+                            <i class="fas fa-book"></i>
+                            <span>My Courses</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="registration.html">
+                            <i class="fas fa-clipboard-list"></i>
+                            <span>Course Registration</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="grades.html">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Grades & Results</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="fees.html">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>Fee Statement</span>
+                        </a>
+                    </li>
+                    <li class="active">
+                        <a href="payment.html">
+                            <i class="fas fa-credit-card"></i>
+                            <span>Make Payment</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="timetable.html">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Timetable</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="library.html">
+                            <i class="fas fa-book-open"></i>
+                            <span>Library</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="logout.html">
+                            <i class="fas fa-sign-out-alt"></i>
+                            <span>Logout</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="portal-main">
+            <header class="portal-header">
+                <div class="header-left">
+                    <button class="sidebar-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <h2>Make Payment</h2>
+                </div>
+                
+                <div class="header-right">
+                    <div class="notifications">
+                        <button class="notification-btn">
+                            <i class="fas fa-bell"></i>
+                            <span class="notification-count">3</span>
+                        </button>
+                    </div>
+                    <div class="user-profile">
+                        <img src="Profile.jpg" alt="Student Avatar">
+                        <span>Nelson Kimethu</span>
+                    </div>
+                </div>
+            </header>
+            
+            <div class="dashboard-content">
+                <!-- Payment Summary -->
+                <div class="payment-summary">
+                    <div class="summary-card">
+                        <div class="summary-icon">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <div class="summary-info">
+                            <h3>$450</h3>
+                            <p>Outstanding Balance</p>
+                        </div>
+                    </div>
+                    <div class="summary-card">
+                        <div class="summary-icon">
+                            <i class="fas fa-calendar"></i>
+                        </div>
+                        <div class="summary-info">
+                            <h3>Jan 31</h3>
+                            <p>Due Date</p>
+                        </div>
+                    </div>
+                    <div class="summary-card">
+                        <div class="summary-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="summary-info">
+                            <h3>15 Days</h3>
+                            <p>Days Remaining</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Payment Form -->
+                <div class="payment-form">
+                    <h3>Payment Details</h3>
+                    <form class="payment-form-content">
+                        <div class="form-group">
+                            <label>Payment Amount</label>
+                            <div class="amount-input">
+                                <span class="currency">$</span>
+                                <input type="number" value="450" min="1" step="0.01" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Payment Method</label>
+                            <div class="payment-methods">
+                                <div class="method-option">
+                                    <input type="radio" name="payment-method" id="credit-card" value="credit-card" checked>
+                                    <label for="credit-card">
+                                        <i class="fas fa-credit-card"></i>
+                                        Credit/Debit Card
+                                    </label>
+                                </div>
+                                <div class="method-option">
+                                    <input type="radio" name="payment-method" id="mobile-money" value="mobile-money">
+                                    <label for="mobile-money">
+                                        <i class="fas fa-mobile-alt"></i>
+                                        Mobile Money
+                                    </label>
+                                </div>
+                                <div class="method-option">
+                                    <input type="radio" name="payment-method" id="bank-transfer" value="bank-transfer">
+                                    <label for="bank-transfer">
+                                        <i class="fas fa-university"></i>
+                                        Bank Transfer
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Credit Card Form -->
+                        <div class="payment-details" id="credit-card-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Card Number</label>
+                                    <input type="text" placeholder="1234 5678 9012 3456" maxlength="19">
+                                </div>
+                                <div class="form-group">
+                                    <label>Cardholder Name</label>
+                                    <input type="text" placeholder="Nelson Kimethu">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Expiry Date</label>
+                                    <input type="text" placeholder="MM/YY">
+                                </div>
+                                <div class="form-group">
+                                    <label>CVV</label>
+                                    <input type="text" placeholder="123" maxlength="4">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Mobile Money Form -->
+                        <div class="payment-details" id="mobile-money-form" style="display: none;">
+                            <div class="form-group">
+                                <label>Mobile Money Provider</label>
+                                <select>
+                                    <option value="mpesa">M-Pesa</option>
+                                    <option value="airtel">Airtel Money</option>
+                                    <option value="telkom">Telkom Money</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Phone Number</label>
+                                <input type="tel" placeholder="+254 743 869 564">
+                            </div>
+                            <div class="form-group">
+                                <label>Payment Reference</label>
+                                <input type="text" placeholder="Student ID or Name">
+                            </div>
+                        </div>
+                        
+                        <!-- Bank Transfer Form -->
+                        <div class="payment-details" id="bank-transfer-form" style="display: none;">
+                            <div class="bank-details">
+                                <h4>Bank Account Details</h4>
+                                <div class="bank-info">
+                                    <p><strong>Bank Name:</strong> Kenya Commercial Bank</p>
+                                    <p><strong>Account Name:</strong> International College</p>
+                                    <p><strong>Account Number:</strong> 1234567890</p>
+                                    <p><strong>Branch:</strong> Garden City Mall</p>
+                                    <p><strong>Swift Code:</strong> KCBLKENX</p>
+                                </div>
+                                <div class="form-group">
+                                    <label>Payment Reference</label>
+                                    <input type="text" placeholder="STU2024001 - Nelson Kimethu">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Payment Description</label>
+                            <textarea placeholder="Tuition fees for Fall 2024 semester"></textarea>
+                        </div>
+                        
+                        <div class="payment-summary-details">
+                            <div class="summary-item">
+                                <span>Payment Amount:</span>
+                                <span>$450.00</span>
+                            </div>
+                            <div class="summary-item">
+                                <span>Processing Fee:</span>
+                                <span>$5.00</span>
+                            </div>
+                            <div class="summary-total">
+                                <span>Total Amount:</span>
+                                <span>$455.00</span>
+                            </div>
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-outline">Cancel</button>
+                            <button type="submit" class="btn btn-primary">Process Payment</button>
+                        </div>
+                    </form>
+                </div>
+                
+                <!-- Payment Instructions -->
+                <div class="payment-instructions">
+                    <h3>Payment Instructions</h3>
+                    <div class="instructions-content">
+                        <div class="instruction-item">
+                            <i class="fas fa-info-circle"></i>
+                            <div>
+                                <h4>Credit/Debit Card</h4>
+                                <p>Enter your card details and the payment will be processed immediately. You will receive a confirmation email.</p>
+                            </div>
+                        </div>
+                        <div class="instruction-item">
+                            <i class="fas fa-info-circle"></i>
+                            <div>
+                                <h4>Mobile Money</h4>
+                                <p>You will receive an SMS prompt to confirm the payment. Enter your PIN to complete the transaction.</p>
+                            </div>
+                        </div>
+                        <div class="instruction-item">
+                            <i class="fas fa-info-circle"></i>
+                            <div>
+                                <h4>Bank Transfer</h4>
+                                <p>Transfer the amount to the provided bank account and include your student ID as the reference.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="portal.js"></script>
+</body>
+</html> 

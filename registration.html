@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Registration - Student Portal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="portal.css">
+</head>
+<body>
+    <div class="portal-container">
+        <!-- Sidebar -->
+        <aside class="portal-sidebar">
+            <div class="sidebar-header">
+                <img src="logo.jpg" alt="College Icon">
+                <h3>Student Portal</h3>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <ul>
+                    <li>
+                        <a href="portal.html">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="profile.html">
+                            <i class="fas fa-user"></i>
+                            <span>My Profile</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="courses.html">
+                            <i class="fas fa-book"></i>
+                            <span>My Courses</span>
+                        </a>
+                    </li>
+                    <li class="active">
+                        <a href="registration.html">
+                            <i class="fas fa-clipboard-list"></i>
+                            <span>Course Registration</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="grades.html">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Grades & Results</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="fees.html">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>Fee Statement</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="payment.html">
+                            <i class="fas fa-credit-card"></i>
+                            <span>Make Payment</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="timetable.html">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Timetable</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="library.html">
+                            <i class="fas fa-book-open"></i>
+                            <span>Library</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="logout.html">
+                            <i class="fas fa-sign-out-alt"></i>
+                            <span>Logout</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="portal-main">
+            <header class="portal-header">
+                <div class="header-left">
+                    <button class="sidebar-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <h2>Course Registration</h2>
+                </div>
+                
+                <div class="header-right">
+                    <div class="notifications">
+                        <button class="notification-btn">
+                            <i class="fas fa-bell"></i>
+                            <span class="notification-count">3</span>
+                        </button>
+                    </div>
+                    <div class="user-profile">
+                        <img src="Profile.jpg" alt="Student Avatar">
+                        <span>Nelson Kimethu</span>
+                    </div>
+                </div>
+            </header>
+            
+            <div class="dashboard-content">
+                <!-- Registration Status -->
+                <div class="registration-status">
+                    <div class="status-card">
+                        <div class="status-icon">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                        <div class="status-info">
+                            <h3>Registration Period</h3>
+                            <p>Open: January 15 - February 15, 2025</p>
+                            <span class="status-badge active">Registration Open</span>
+                        </div>
+                    </div>
+                    <div class="status-card">
+                        <div class="status-icon">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                        <div class="status-info">
+                            <h3>Payment Status</h3>
+                            <p>Outstanding: $450.00</p>
+                            <span class="status-badge warning">Payment Required</span>
+                        </div>
+                    </div>
+                    <div class="status-card">
+                        <div class="status-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="status-info">
+                            <h3>Current Load</h3>
+                            <p>18 Credits / 24 Max</p>
+                            <span class="status-badge success">Within Limit</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Registration Tabs -->
+                <div class="registration-tabs">
+                    <button class="tab-btn active" data-tab="available">Available Courses</button>
+                    <button class="tab-btn" data-tab="selected">Selected Courses</button>
+                    <button class="tab-btn" data-tab="enrolled">Currently Enrolled</button>
+                </div>
+                
+                <!-- Available Courses Tab -->
+                <div class="tab-content active" id="available">
+                    <div class="course-filters">
+                        <div class="filter-group">
+                            <label>School:</label>
+                            <select class="filter-select">
+                                <option value="all">All Schools</option>
+                                <option value="informatics">School of Informatics</option>
+                                <option value="business">School of Business</option>
+                                <option value="health">School of Health Sciences</option>
+                                <option value="engineering">School of Engineering</option>
+                                <option value="education">School of Education</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label>Credits:</label>
+                            <select class="filter-select">
+                                <option value="all">All Credits</option>
+                                <option value="1">1 Credit</option>
+                                <option value="2">2 Credits</option>
+                                <option value="3">3 Credits</option>
+                                <option value="4">4 Credits</option>
+                            </select>
+                        </div>
+                        <div class="search-box">
+                            <input type="text" placeholder="Search courses...">
+                            <i class="fas fa-search"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="available-courses">
+                        <!-- Available Course 1 -->
+                        <div class="course-card available">
+                            <div class="course-header">
+                                <div class="course-info">
+                                    <h3>Mobile App Development</h3>
+                                    <p class="course-code">CS206 - 3 Credits</p>
+                                    <p class="instructor">Instructor: Dr. Grace Wambui</p>
+                                </div>
+                                <div class="course-status">
+                                    <span class="status-badge available">Available</span>
+                                </div>
+                            </div>
+                            
+                            <div class="course-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Mon, Wed 10:00 AM - 11:30 AM</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Room 304, Mobile Lab</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>Available Seats: 15/25</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-money-bill-wave"></i>
+                                    <span>Fee: $300</span>
+                                </div>
+                            </div>
+                            
+                            <div class="course-description">
+                                <p>Learn to develop mobile applications for iOS and Android platforms using modern frameworks and tools.</p>
+                            </div>
+                            
+                            <div class="course-actions">
+                                <button class="btn btn-primary add-course" data-course="CS206">Add to Cart</button>
+                                <button class="btn btn-outline">View Details</button>
+                            </div>
+                        </div>
+                        
+                        <!-- Available Course 2 -->
+                        <div class="course-card available">
+                            <div class="course-header">
+                                <div class="course-info">
+                                    <h3>Cybersecurity Fundamentals</h3>
+                                    <p class="course-code">CS207 - 4 Credits</p>
+                                    <p class="instructor">Instructor: Prof. David Njoroge</p>
+                                </div>
+                                <div class="course-status">
+                                    <span class="status-badge available">Available</span>
+                                </div>
+                            </div>
+                            
+                            <div class="course-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Tue, Thu 2:00 PM - 3:30 PM</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Room 405, Security Lab</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>Available Seats: 8/20</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-money-bill-wave"></i>
+                                    <span>Fee: $400</span>
+                                </div>
+                            </div>
+                            
+                            <div class="course-description">
+                                <p>Introduction to cybersecurity principles, threats, and defense mechanisms for protecting digital systems.</p>
+                            </div>
+                            
+                            <div class="course-actions">
+                                <button class="btn btn-primary add-course" data-course="CS207">Add to Cart</button>
+                                <button class="btn btn-outline">View Details</button>
+                            </div>
+                        </div>
+                        
+                        <!-- Available Course 3 -->
+                        <div class="course-card available">
+                            <div class="course-header">
+                                <div class="course-info">
+                                    <h3>Artificial Intelligence</h3>
+                                    <p class="course-code">CS208 - 4 Credits</p>
+                                    <p class="instructor">Instructor: Dr. John Mwangi</p>
+                                </div>
+                                <div class="course-status">
+                                    <span class="status-badge available">Available</span>
+                                </div>
+                            </div>
+                            
+                            <div class="course-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Fri 9:00 AM - 12:00 PM</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Room 306, AI Lab</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>Available Seats: 12/25</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-money-bill-wave"></i>
+                                    <span>Fee: $450</span>
+                                </div>
+                            </div>
+                            
+                            <div class="course-description">
+                                <p>Explore machine learning algorithms, neural networks, and AI applications in modern computing.</p>
+                            </div>
+                            
+                            <div class="course-actions">
+                                <button class="btn btn-primary add-course" data-course="CS208">Add to Cart</button>
+                                <button class="btn btn-outline">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Selected Courses Tab -->
+                <div class="tab-content" id="selected">
+                    <div class="selected-courses">
+                        <div class="cart-summary">
+                            <h3>Registration Cart</h3>
+                            <div class="cart-items">
+                                <div class="cart-item">
+                                    <span>Mobile App Development (CS206)</span>
+                                    <span>3 Credits - $300</span>
+                                    <button class="remove-course" data-course="CS206">
+                                        <i class="fas fa-times"></i>
+                                    </button>
+                                </div>
+                                <div class="cart-item">
+                                    <span>Cybersecurity Fundamentals (CS207)</span>
+                                    <span>4 Credits - $400</span>
+                                    <button class="remove-course" data-course="CS207">
+                                        <i class="fas fa-times"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="cart-total">
+                                <div class="total-item">
+                                    <span>Total Credits:</span>
+                                    <span>7</span>
+                                </div>
+                                <div class="total-item">
+                                    <span>Total Fee:</span>
+                                    <span>$700</span>
+                                </div>
+                            </div>
+                            <div class="cart-actions">
+                                <button class="btn btn-outline">Clear Cart</button>
+                                <button class="btn btn-primary">Register Selected Courses</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Currently Enrolled Tab -->
+                <div class="tab-content" id="enrolled">
+                    <div class="enrolled-courses">
+                        <h3>Currently Enrolled Courses</h3>
+                        <div class="enrolled-list">
+                            <div class="enrolled-item">
+                                <div class="enrolled-info">
+                                    <h4>Web Development Fundamentals</h4>
+                                    <p>CS201 - 3 Credits</p>
+                                    <p>Instructor: Dr. Wycliffe Wakoli</p>
+                                </div>
+                                <div class="enrolled-status">
+                                    <span class="status-badge active">Enrolled</span>
+                                </div>
+                            </div>
+                            <div class="enrolled-item">
+                                <div class="enrolled-info">
+                                    <h4>Database Systems</h4>
+                                    <p>CS202 - 4 Credits</p>
+                                    <p>Instructor: Prof. Sarah Muthoni</p>
+                                </div>
+                                <div class="enrolled-status">
+                                    <span class="status-badge active">Enrolled</span>
+                                </div>
+                            </div>
+                            <div class="enrolled-item">
+                                <div class="enrolled-info">
+                                    <h4>Computer Networks</h4>
+                                    <p>CS203 - 3 Credits</p>
+                                    <p>Instructor: Dr. James Ochieng</p>
+                                </div>
+                                <div class="enrolled-status">
+                                    <span class="status-badge active">Enrolled</span>
+                                </div>
+                            </div>
+                            <div class="enrolled-item">
+                                <div class="enrolled-info">
+                                    <h4>Software Engineering</h4>
+                                    <p>CS204 - 4 Credits</p>
+                                    <p>Instructor: Prof. Mary Wanjiku</p>
+                                </div>
+                                <div class="enrolled-status">
+                                    <span class="status-badge active">Enrolled</span>
+                                </div>
+                            </div>
+                            <div class="enrolled-item">
+                                <div class="enrolled-info">
+                                    <h4>Data Structures & Algorithms</h4>
+                                    <p>CS205 - 4 Credits</p>
+                                    <p>Instructor: Dr. Peter Kamau</p>
+                                </div>
+                                <div class="enrolled-status">
+                                    <span class="status-badge active">Enrolled</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="portal.js"></script>
+</body>
+</html> 

@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Timetable - Student Portal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="portal.css">
+</head>
+<body>
+    <div class="portal-container">
+        <!-- Sidebar -->
+        <aside class="portal-sidebar">
+            <div class="sidebar-header">
+                <img src="logo.jpg" alt="College Icon">
+                <h3>Student Portal</h3>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <ul>
+                    <li>
+                        <a href="portal.html">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="profile.html">
+                            <i class="fas fa-user"></i>
+                            <span>My Profile</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="courses.html">
+                            <i class="fas fa-book"></i>
+                            <span>My Courses</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="registration.html">
+                            <i class="fas fa-clipboard-list"></i>
+                            <span>Course Registration</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="grades.html">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Grades & Results</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="fees.html">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>Fee Statement</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="payment.html">
+                            <i class="fas fa-credit-card"></i>
+                            <span>Make Payment</span>
+                        </a>
+                    </li>
+                    <li class="active">
+                        <a href="timetable.html">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Timetable</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="library.html">
+                            <i class="fas fa-book-open"></i>
+                            <span>Library</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="logout.html">
+                            <i class="fas fa-sign-out-alt"></i>
+                            <span>Logout</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="portal-main">
+            <header class="portal-header">
+                <div class="header-left">
+                    <button class="sidebar-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <h2>Class Timetable</h2>
+                </div>
+                
+                <div class="header-right">
+                    <div class="notifications">
+                        <button class="notification-btn">
+                            <i class="fas fa-bell"></i>
+                            <span class="notification-count">3</span>
+                        </button>
+                    </div>
+                    <div class="user-profile">
+                        <img src="Profile.jpg" alt="Student Avatar">
+                        <span>Nelson Kimethu</span>
+                    </div>
+                </div>
+            </header>
+            
+            <div class="dashboard-content">
+                <!-- Timetable Summary -->
+                <div class="timetable-summary">
+                    <div class="summary-card">
+                        <div class="summary-icon">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                        <div class="summary-info">
+                            <h3>5</h3>
+                            <p>Classes Today</p>
+                        </div>
+                    </div>
+                    <div class="summary-card">
+                        <div class="summary-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="summary-info">
+                            <h3>18</h3>
+                            <p>Hours per Week</p>
+                        </div>
+                    </div>
+                    <div class="summary-card">
+                        <div class="summary-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="summary-info">
+                            <h3>3</h3>
+                            <p>Different Buildings</p>
+                        </div>
+                    </div>
+                    <div class="summary-card">
+                        <div class="summary-icon">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <div class="summary-info">
+                            <h3>2</h3>
+                            <p>Upcoming Exams</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Timetable Controls -->
+                <div class="timetable-controls">
+                    <div class="view-controls">
+                        <button class="view-btn active" data-view="weekly">Weekly View</button>
+                        <button class="view-btn" data-view="daily">Daily View</button>
+                        <button class="view-btn" data-view="monthly">Monthly View</button>
+                    </div>
+                    <div class="date-controls">
+                        <button class="date-btn" id="prev-week">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <span class="current-date">January 13 - 19, 2025</span>
+                        <button class="date-btn" id="next-week">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                    <div class="timetable-actions">
+                        <button class="btn btn-outline">Download PDF</button>
+                        <button class="btn btn-primary">Print Timetable</button>
+                    </div>
+                </div>
+                
+                <!-- Weekly Timetable -->
+                <div class="timetable-view active" id="weekly-view">
+                    <div class="timetable-grid">
+                        <div class="time-column">
+                            <div class="time-header">Time</div>
+                            <div class="time-slot">8:00 AM</div>
+                            <div class="time-slot">9:00 AM</div>
+                            <div class="time-slot">10:00 AM</div>
+                            <div class="time-slot">11:00 AM</div>
+                            <div class="time-slot">12:00 PM</div>
+                            <div class="time-slot">1:00 PM</div>
+                            <div class="time-slot">2:00 PM</div>
+                            <div class="time-slot">3:00 PM</div>
+                            <div class="time-slot">4:00 PM</div>
+                            <div class="time-slot">5:00 PM</div>
+                        </div>
+                        
+                        <div class="day-column">
+                            <div class="day-header">Monday</div>
+                            <div class="class-slot" style="grid-row: 2 / 4;">
+                                <div class="class-info">
+                                    <h4>Web Development</h4>
+                                    <p>CS201 - Room 301</p>
+                                    <p>Dr. Wakoli</p>
+                                </div>
+                            </div>
+                            <div class="class-slot" style="grid-row: 5 / 7;">
+                                <div class="class-info">
+                                    <h4>Database Systems</h4>
+                                    <p>CS202 - Room 205</p>
+                                    <p>Prof. Muthoni</p>
+                                </div>
+                            </div>
+                            <div class="class-slot" style="grid-row: 8 / 10;">
+                                <div class="class-info">
+                                    <h4>Computer Networks</h4>
+                                    <p>CS203 - Room 401</p>
+                                    <p>Dr. Ochieng</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="day-column">
+                            <div class="day-header">Tuesday</div>
+                            <div class="class-slot" style="grid-row: 4 / 6;">
+                                <div class="class-info">
+                                    <h4>Database Systems</h4>
+                                    <p>CS202 - Room 205</p>
+                                    <p>Prof. Muthoni</p>
+                                </div>
+                            </div>
+                            <div class="class-slot" style="grid-row: 9 / 12;">
+                                <div class="class-info">
+                                    <h4>Software Engineering</h4>
+                                    <p>CS204 - Room 302</p>
+                                    <p>Prof. Wanjiku</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="day-column">
+                            <div class="day-header">Wednesday</div>
+                            <div class="class-slot" style="grid-row: 2 / 4;">
+                                <div class="class-info">
+                                    <h4>Web Development</h4>
+                                    <p>CS201 - Room 301</p>
+                                    <p>Dr. Wakoli</p>
+                                </div>
+                            </div>
+                            <div class="class-slot" style="grid-row: 8 / 10;">
+                                <div class="class-info">
+                                    <h4>Computer Networks</h4>
+                                    <p>CS203 - Room 401</p>
+                                    <p>Dr. Ochieng</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="day-column">
+                            <div class="day-header">Thursday</div>
+                            <div class="class-slot" style="grid-row: 4 / 6;">
+                                <div class="class-info">
+                                    <h4>Database Systems</h4>
+                                    <p>CS202 - Room 205</p>
+                                    <p>Prof. Muthoni</p>
+                                </div>
+                            </div>
+                            <div class="class-slot" style="grid-row: 9 / 12;">
+                                <div class="class-info">
+                                    <h4>Software Engineering</h4>
+                                    <p>CS204 - Room 302</p>
+                                    <p>Prof. Wanjiku</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="day-column">
+                            <div class="day-header">Friday</div>
+                            <div class="class-slot" style="grid-row: 4 / 7;">
+                                <div class="class-info">
+                                    <h4>Data Structures</h4>
+                                    <p>CS205 - Room 303</p>
+                                    <p>Dr. Kamau</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Today's Schedule -->
+                <div class="today-schedule">
+                    <h3>Today's Schedule (Monday, January 13)</h3>
+                    <div class="schedule-list">
+                        <div class="schedule-item">
+                            <div class="schedule-time">
+                                <span class="time">9:00 AM - 10:30 AM</span>
+                            </div>
+                            <div class="schedule-info">
+                                <h4>Web Development Fundamentals</h4>
+                                <p><i class="fas fa-map-marker-alt"></i> Room 301, Computer Lab</p>
+                                <p><i class="fas fa-user"></i> Dr. Wycliffe Wakoli</p>
+                                <p><i class="fas fa-book"></i> CS201 - 3 Credits</p>
+                            </div>
+                            <div class="schedule-status">
+                                <span class="status-badge upcoming">Upcoming</span>
+                            </div>
+                        </div>
+                        
+                        <div class="schedule-item">
+                            <div class="schedule-time">
+                                <span class="time">11:00 AM - 12:30 PM</span>
+                            </div>
+                            <div class="schedule-info">
+                                <h4>Database Systems</h4>
+                                <p><i class="fas fa-map-marker-alt"></i> Room 205, Database Lab</p>
+                                <p><i class="fas fa-user"></i> Prof. Sarah Muthoni</p>
+                                <p><i class="fas fa-book"></i> CS202 - 4 Credits</p>
+                            </div>
+                            <div class="schedule-status">
+                                <span class="status-badge upcoming">Upcoming</span>
+                            </div>
+                        </div>
+                        
+                        <div class="schedule-item">
+                            <div class="schedule-time">
+                                <span class="time">2:00 PM - 3:30 PM</span>
+                            </div>
+                            <div class="schedule-info">
+                                <h4>Computer Networks</h4>
+                                <p><i class="fas fa-map-marker-alt"></i> Room 401, Network Lab</p>
+                                <p><i class="fas fa-user"></i> Dr. James Ochieng</p>
+                                <p><i class="fas fa-book"></i> CS203 - 3 Credits</p>
+                            </div>
+                            <div class="schedule-status">
+                                <span class="status-badge upcoming">Upcoming</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Upcoming Events -->
+                <div class="upcoming-events">
+                    <h3>Upcoming Events & Deadlines</h3>
+                    <div class="events-list">
+                        <div class="event-item">
+                            <div class="event-date">
+                                <span class="day">15</span>
+                                <span class="month">Jan</span>
+                            </div>
+                            <div class="event-info">
+                                <h4>Data Structures Project Due</h4>
+                                <p>Submit final project for CS205</p>
+                                <small>Due in 2 days</small>
+                            </div>
+                            <div class="event-type">
+                                <span class="event-badge assignment">Assignment</span>
+                            </div>
+                        </div>
+                        
+                        <div class="event-item">
+                            <div class="event-date">
+                                <span class="day">20</span>
+                                <span class="month">Jan</span>
+                            </div>
+                            <div class="event-info">
+                                <h4>Midterm Exams Begin</h4>
+                                <p>All registered courses</p>
+                                <small>Starts in 1 week</small>
+                            </div>
+                            <div class="event-type">
+                                <span class="event-badge exam">Exam</span>
+                            </div>
+                        </div>
+                        
+                        <div class="event-item">
+                            <div class="event-date">
+                                <span class="day">25</span>
+                                <span class="month">Jan</span>
+                            </div>
+                            <div class="event-info">
+                                <h4>Course Registration Deadline</h4>
+                                <p>Last day to register for new courses</p>
+                                <small>Due in 12 days</small>
+                            </div>
+                            <div class="event-type">
+                                <span class="event-badge deadline">Deadline</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="portal.js"></script>
+</body>
+</html> 

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logout - Student Portal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="portal.css">
+</head>
+<body>
+    <div class="portal-container">
+        <!-- Sidebar -->
+        <aside class="portal-sidebar">
+            <div class="sidebar-header">
+                <img src="logo.jpg" alt="College Icon">
+                <h3>Student Portal</h3>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <ul>
+                    <li>
+                        <a href="portal.html">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="profile.html">
+                            <i class="fas fa-user"></i>
+                            <span>My Profile</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="courses.html">
+                            <i class="fas fa-book"></i>
+                            <span>My Courses</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="registration.html">
+                            <i class="fas fa-clipboard-list"></i>
+                            <span>Course Registration</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="grades.html">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Grades & Results</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="fees.html">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>Fee Statement</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="payment.html">
+                            <i class="fas fa-credit-card"></i>
+                            <span>Make Payment</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="timetable.html">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Timetable</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="library.html">
+                            <i class="fas fa-book-open"></i>
+                            <span>Library</span>
+                        </a>
+                    </li>
+                    <li class="active">
+                        <a href="logout.html">
+                            <i class="fas fa-sign-out-alt"></i>
+                            <span>Logout</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="portal-main">
+            <header class="portal-header">
+                <div class="header-left">
+                    <button class="sidebar-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <h2>Logout</h2>
+                </div>
+                
+                <div class="header-right">
+                    <div class="notifications">
+                        <button class="notification-btn">
+                            <i class="fas fa-bell"></i>
+                            <span class="notification-count">3</span>
+                        </button>
+                    </div>
+                    <div class="user-profile">
+                        <img src="Profile.jpg" alt="Student Avatar">
+                        <span>Nelson Kimethu</span>
+                    </div>
+                </div>
+            </header>
+            
+            <div class="dashboard-content">
+                <!-- Logout Confirmation -->
+                <div class="logout-container">
+                    <div class="logout-card">
+                        <div class="logout-icon">
+                            <i class="fas fa-sign-out-alt"></i>
+                        </div>
+                        <h2>Confirm Logout</h2>
+                        <p>Are you sure you want to log out of your student portal?</p>
+                        
+                        <div class="session-info">
+                            <h4>Current Session Information</h4>
+                            <div class="session-details">
+                                <div class="session-item">
+                                    <span class="label">User:</span>
+                                    <span class="value">Nelson Kimethu (STU2024001)</span>
+                                </div>
+                                <div class="session-item">
+                                    <span class="label">Login Time:</span>
+                                    <span class="value">January 13, 2025 - 9:30 AM</span>
+                                </div>
+                                <div class="session-item">
+                                    <span class="label">Session Duration:</span>
+                                    <span class="value">2 hours 15 minutes</span>
+                                </div>
+                                <div class="session-item">
+                                    <span class="label">Last Activity:</span>
+                                    <span class="value">2 minutes ago</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="logout-warning">
+                            <i class="fas fa-exclamation-triangle"></i>
+                            <div>
+                                <h4>Important Reminders</h4>
+                                <ul>
+                                    <li>Save any unsaved work before logging out</li>
+                                    <li>Clear your browser cache for security</li>
+                                    <li>Don't share your login credentials</li>
+                                    <li>Log out from all devices if using public computers</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="logout-actions">
+                            <button class="btn btn-outline" onclick="goBack()">
+                                <i class="fas fa-arrow-left"></i>
+                                Cancel
+                            </button>
+                            <button class="btn btn-danger" onclick="confirmLogout()">
+                                <i class="fas fa-sign-out-alt"></i>
+                                Confirm Logout
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Security Tips -->
+                <div class="security-tips">
+                    <h3>Security Tips</h3>
+                    <div class="tips-grid">
+                        <div class="tip-card">
+                            <div class="tip-icon">
+                                <i class="fas fa-lock"></i>
+                            </div>
+                            <h4>Strong Passwords</h4>
+                            <p>Use a combination of letters, numbers, and special characters</p>
+                        </div>
+                        
+                        <div class="tip-card">
+                            <div class="tip-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h4>Two-Factor Authentication</h4>
+                            <p>Enable 2FA for additional security on your account</p>
+                        </div>
+                        
+                        <div class="tip-card">
+                            <div class="tip-icon">
+                                <i class="fas fa-eye-slash"></i>
+                            </div>
+                            <h4>Private Browsing</h4>
+                            <p>Use incognito mode when accessing from public computers</p>
+                        </div>
+                        
+                        <div class="tip-card">
+                            <div class="tip-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <h4>Regular Logouts</h4>
+                            <p>Always log out when you're done using the portal</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div class="quick-links">
+                    <h3>Quick Links</h3>
+                    <div class="links-grid">
+                        <a href="index.html" class="link-card">
+                            <i class="fas fa-home"></i>
+                            <span>College Homepage</span>
+                        </a>
+                        <a href="contact.html" class="link-card">
+                            <i class="fas fa-envelope"></i>
+                            <span>Contact Support</span>
+                        </a>
+                        <a href="#" class="link-card">
+                            <i class="fas fa-question-circle"></i>
+                            <span>Help & FAQ</span>
+                        </a>
+                        <a href="#" class="link-card">
+                            <i class="fas fa-cog"></i>
+                            <span>Portal Settings</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        function goBack() {
+            window.history.back();
+        }
+        
+        function confirmLogout() {
+            // Show loading state
+            const logoutBtn = document.querySelector('.btn-danger');
+            const originalText = logoutBtn.innerHTML;
+            logoutBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Logging out...';
+            logoutBtn.disabled = true;
+            
+            // Simulate logout process
+            setTimeout(() => {
+                // Clear session data (in real implementation)
+                localStorage.removeItem('studentSession');
+                sessionStorage.clear();
+                
+                // Redirect to login page
+                window.location.href = 'index.html';
+            }, 2000);
+        }
+        
+        // Auto-logout warning
+        let inactivityTimer;
+        const INACTIVITY_TIMEOUT = 30 * 60 * 1000; // 30 minutes
+        
+        function resetInactivityTimer() {
+            clearTimeout(inactivityTimer);
+            inactivityTimer = setTimeout(() => {
+                alert('You have been inactive for 30 minutes. You will be logged out automatically for security reasons.');
+                confirmLogout();
+            }, INACTIVITY_TIMEOUT);
+        }
+        
+        // Reset timer on user activity
+        document.addEventListener('mousemove', resetInactivityTimer);
+        document.addEventListener('keypress', resetInactivityTimer);
+        document.addEventListener('click', resetInactivityTimer);
+        
+        // Initialize timer
+        resetInactivityTimer();
+    </script>
+</body>
+</html> 

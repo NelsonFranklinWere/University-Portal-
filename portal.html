@@ -1,0 +1,275 @@
+<!-- portal/dashboard.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal - Premier College</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="portal.css">
+</head>
+<body>
+    <div class="portal-container">
+        <!-- Sidebar -->
+        <aside class="portal-sidebar">
+            <div class="sidebar-header">
+                <img src="logo.jpg" alt="College Icon">
+                <h3>Student Portal</h3>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="active">
+                        <a href="dashboard.html">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="profile.html">
+                            <i class="fas fa-user"></i>
+                            <span>My Profile</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="courses.html">
+                            <i class="fas fa-book"></i>
+                            <span>My Courses</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="registration.html">
+                            <i class="fas fa-clipboard-list"></i>
+                            <span>Course Registration</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="grades.html">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Grades & Results</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="fees.html">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>Fee Statement</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="payment.html">
+                            <i class="fas fa-credit-card"></i>
+                            <span>Make Payment</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="timetable.html">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Timetable</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="library.html">
+                            <i class="fas fa-book-open"></i>
+                            <span>Library</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="logout.html">
+                            <i class="fas fa-sign-out-alt"></i>
+                            <span>Logout</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="portal-main">
+            <header class="portal-header">
+                <div class="header-left">
+                    <button class="sidebar-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <h2>Student Dashboard</h2>
+                </div>
+                
+                <div class="header-right">
+                    <div class="notifications">
+                        <button class="notification-btn">
+                            <i class="fas fa-bell"></i>
+                            <span class="notification-count">3</span>
+                        </button>
+                    </div>
+                    <div class="user-profile">
+                        <img src="Profile.jpg" alt="Student Avatar">
+                        <span>Nelson Kimethu</span>
+                    </div>
+                </div>
+            </header>
+            
+            <div class="dashboard-content">
+                <!-- Welcome Banner -->
+                <div class="welcome-banner">
+                    <div class="welcome-text">
+                        <h3>Welcome back, Nelson!</h3>
+                        <p>You have 2 new notifications and 1 upcoming assignment.</p>
+                    </div>
+                    <div class="welcome-actions">
+                        <a href="courses.html" class="btn btn-primary">View Courses</a>
+                        <a href="timetable.html" class="btn btn-outline">View Timetable</a>
+                    </div>
+                </div>
+                
+                <!-- Dashboard Stats -->
+                <div class="dashboard-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon bg-primary">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h4>Registered Courses</h4>
+                            <p>5 Courses</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon bg-success">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h4>Completed Assignments</h4>
+                            <p>8/10</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon bg-warning">
+                            <i class="fas fa-exclamation-circle"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h4>Pending Payments</h4>
+                            <p>$450.00</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon bg-info">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h4>Upcoming Classes</h4>
+                            <p>3 Today</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Recent Activities and Upcoming Deadlines -->
+                <div class="dashboard-sections">
+                    <section class="recent-activities">
+                        <h3><i class="fas fa-history"></i> Recent Activities</h3>
+                        <ul class="activity-list">
+                            <li>
+                                <i class="fas fa-check-circle text-success"></i>
+                                <div class="activity-content">
+                                    <p>Submitted assignment for Database Systems</p>
+                                    <small>2 hours ago</small>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-book text-primary"></i>
+                                <div class="activity-content">
+                                    <p>Registered for Web Development course</p>
+                                    <small>1 day ago</small>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-money-bill-wave text-info"></i>
+                                <div class="activity-content">
+                                    <p>Made payment of $300 for semester fees</p>
+                                    <small>3 days ago</small>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-comment-alt text-secondary"></i>
+                                <div class="activity-content">
+                                    <p>New message from Dr. Wycliffe (Java Fundamentals)</p>
+                                    <small>1 week ago</small>
+                                </div>
+                            </li>
+                        </ul>
+                    </section>
+                    
+                    <section class="upcoming-deadlines">
+                        <h3><i class="fas fa-calendar-check"></i> Upcoming Deadlines</h3>
+                        <ul class="deadline-list">
+                            <li>
+                                <div class="deadline-date">
+                                    <span class="day">15</span>
+                                    <span class="month">Jun</span>
+                                </div>
+                                <div class="deadline-info">
+                                    <h4>Data Structures Project</h4>
+                                    <p>Computer Science - Dr. Wakoli</p>
+                                    <small>Due in 3 days</small>
+                                </div>
+                                <a href="#" class="btn btn-sm btn-outline">View Details</a>
+                            </li>
+                            <li>
+                                <div class="deadline-date">
+                                    <span class="day">20</span>
+                                    <span class="month">Jun</span>
+                                </div>
+                                <div class="deadline-info">
+                                    <h4>Midterm Exams Begin</h4>
+                                    <p>All registered courses</p>
+                                    <small>Due in 1 week</small>
+                                </div>
+                                <a href="#" class="btn btn-sm btn-outline">View Timetable</a>
+                            </li>
+                        </ul>
+                    </section>
+                </div>
+                
+                <!-- Course Progress -->
+                <section class="course-progress">
+                    <h3><i class="fas fa-chart-line"></i> Course Progress</h3>
+                    <div class="progress-grid">
+                        <div class="progress-card">
+                            <h4>Web Development</h4>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 65%"></div>
+                            </div>
+                            <div class="progress-meta">
+                                <span>65% Complete</span>
+                                <span>12/18 Lessons</span>
+                            </div>
+                        </div>
+                        <div class="progress-card">
+                            <h4>Database Systems</h4>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 45%"></div>
+                            </div>
+                            <div class="progress-meta">
+                                <span>45% Complete</span>
+                                <span>8/18 Lessons</span>
+                            </div>
+                        </div>
+                        <div class="progress-card">
+                            <h4>Computer Networks</h4>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 30%"></div>
+                            </div>
+                            <div class="progress-meta">
+                                <span>30% Complete</span>
+                                <span>5/18 Lessons</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="portal.js"></script>
+</body>
+</html>

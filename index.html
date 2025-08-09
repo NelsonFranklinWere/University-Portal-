@@ -1,0 +1,341 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>International College - Excellence in Education</title>
+    <meta name="description" content="Premier College offers accredited diploma and certificate programs in Informatics, Health Sciences, and more.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar">
+        <marquee behavior="scroll" direction="left">
+              <p><i class="fas fa-bullhorn"></i> Applications for September 2025 intake now open!</p>
+        </marquee>
+        <a href="admissions.html" class="apply-now">Apply Now</a>
+    </div>
+
+    <!-- Enhanced Header with Mega Menu -->
+    <header class="sticky-header">
+        <div class="header-container">
+            <div class="logo-container">
+                <img src="logo.jpg" alt="Premier College Logo" class="logo">
+                <div class="logo-text">
+                    <h1>International College</h1>
+                    <p>Quality Education Since 1995</p>
+                </div>
+            </div>
+            
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="schools.html">Schools <i class="fas fa-chevron-down"></i></a>
+                        <div class="mega-menu">
+                            <div class="mega-menu-column">
+                                <h4>Informatics School</h4>
+                                <ul>
+                                    <li><a href="schools/informatics/computer-science.html">Computer Science</a></li>
+                                    <li><a href="schools/informatics/information-technology.html">Information Technology</a></li>
+                                    <li><a href="schools/informatics/cybersecurity.html">Cybersecurity</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-menu-column">
+                                <h4>Health Sciences</h4>
+                                <ul>
+                                    <li><a href="schools/health/nursing.html">Nursing</a></li>
+                                    <li><a href="schools/health/pharmacy.html">Pharmacy</a></li>
+                                    <li><a href="schools/health/public-health.html">Public Health</a></li>
+                                </ul>
+                            </div>
+                            <!-- More schools -->
+                        </div>
+                    </li>
+                    <li><a href="courses.html">Courses & Fees</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="news.html">News & Events</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-cta">
+                <a href="login.html" class="portal-btn"><i class="fas fa-user-graduate"></i> Student Portal</a>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section with Search -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Shape Your Future With Quality Education</h1>
+            <p>Accredited diploma and certificate programs designed for career success</p>
+            
+            <div class="hero-search">
+                <form action="courses.html" method="GET">
+                    <input type="text" placeholder="Search courses..." name="search">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </form>
+            </div>
+            
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">15+</span>
+                    <span class="stat-label">Programs</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">98%</span>
+                    <span class="stat-label">Graduate Employment</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">5</span>
+                    <span class="stat-label">Schools</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Programs Section -->
+    <section class="featured-programs">
+        <h2>Our Featured Programs</h2>
+        <p class="section-subtitle">Browse our most popular courses</p>
+        
+        <div class="programs-grid">
+            <!-- Program 1 -->
+            <div class="program-card">
+                <div class="program-badge">Diploma</div>
+                <div class="program-image" style="background-image: url('comp.jpg');"></div>
+                <div class="program-content">
+                    <h3>Diploma in Computer Science</h3>
+                    <div class="program-meta">
+                        <span><i class="fas fa-clock"></i> 2 Years</span>
+                        <span><i class="fas fa-money-bill-wave"></i> $1,200/semester</span>
+                    </div>
+                    <p>Comprehensive training in software development, algorithms, and system design.</p>
+                    <div class="program-actions">
+                        <a href="courses/computer-science.html" class="details-btn">View Details</a>
+                        <a href="admissions.html" class="apply-btn">Apply Now</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Program 2 -->
+            <div class="program-card">
+                <div class="program-badge">Certificate</div>
+                <div class="program-image" style="background-image: url('nursni.jpg');"></div>
+                <div class="program-content">
+                    <h3>Certificate in Nursing</h3>
+                    <div class="program-meta">
+                        <span><i class="fas fa-clock"></i> 1 Year</span>
+                        <span><i class="fas fa-money-bill-wave"></i> $900/semester</span>
+                    </div>
+                    <p>Practical nursing skills training for healthcare professionals.</p>
+                    <div class="program-actions">
+                        <a href="courses/nursing.html" class="details-btn">View Details</a>
+                        <a href="admissions.html" class="apply-btn">Apply Now</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- More programs -->
+        </div>
+        
+        <div class="section-cta">
+            <a href="courses.html" class="view-all-btn">View All Programs <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- Admissions Timeline Section -->
+    <section class="admissions-timeline">
+        <h2>Admissions Process</h2>
+        <p class="section-subtitle">How to join our college</p>
+        
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-icon">
+                    <i class="fas fa-search"></i>
+                </div>
+                <div class="timeline-content">
+                    <h3>Explore Programs</h3>
+                    <p>Browse our courses and find your perfect fit</p>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-icon">
+                    <i class="fas fa-file-alt"></i>
+                </div>
+                <div class="timeline-content">
+                    <h3>Submit Application</h3>
+                    <p>Complete our online application form</p>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <div class="timeline-content">
+                    <h3>Receive Admission</h3>
+                    <p>Get your acceptance letter</p>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-icon">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+                <div class="timeline-content">
+                    <h3>Begin Classes</h3>
+                    <p>Start your educational journey</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <h2>What Our Students Say</h2>
+        <p class="section-subtitle">Success stories from our graduates</p>
+        
+        <div class="testimonial-slider">
+            <!-- Testimonial 1 -->
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p>The Computer Science program gave me practical skills that landed me a job before graduation. The instructors are industry experts who really care about student success.</p>
+                </div>
+                <div class="testimonial-author">
+                    <img src="jessy.jpg" alt="Sarah Johnson">
+                    <div class="author-info">
+                        <h4>Jessy Nandy</h4>
+                        <p>Diploma in Computer Science, 2024</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- More testimonials -->
+        </div>
+    </section>
+
+    <!-- News & Events Section -->
+    <section class="news-events">
+        <div class="section-header">
+            <h2>Latest News & Events</h2>
+            <a href="news.html" class="view-all">View All</a>
+        </div>
+        
+        <div class="news-grid">
+            <!-- News Item 1 -->
+            <article class="news-card">
+                <div class="news-image">
+                    <img src="gradbest.jpg" alt="Graduation Ceremony">
+                    <div class="news-date">
+                        <span class="day">15</span>
+                        <span class="month">Jun</span>
+                    </div>
+                </div>
+                <div class="news-content">
+                    <h3><a href="news/graduation-2023.html">Annual Graduation Ceremony 2025</a></h3>
+                    <p class="news-excerpt">Join us as we celebrate the achievements of our graduating class of 2025.</p>
+                    <a href="news/graduation-2023.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </article>
+            
+            <!-- More news items -->
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta-section">
+        <div class="cta-container">
+            <div class="cta-content">
+                <h2>Ready to Start Your Journey?</h2>
+                <p>Applications are now open for the next intake. Don't miss your chance to join our vibrant learning community.</p>
+                <div class="cta-buttons">
+                    <a href="admissions.html" class="cta-button-primary">Apply Now</a>
+                    <a href="contact.html" class="cta-button-secondary">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="news.html">News & Events</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Schools</h3>
+                <ul>
+                    <li><a href="schools/informatics.html">School of Informatics</a></li>
+                    <li><a href="schools/health.html">School of Health Sciences</a></li>
+                    <li><a href="schools/business.html">School of Business</a></li>
+                    <li><a href="schools/engineering.html">School of Engineering</a></li>
+                    <li><a href="schools/education.html">School of Education</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Contact Info</h3>
+                <address>
+                    <p><i class="fas fa-map-marker-alt"></i>Mombasa Road, Garden City</p>
+                    <p><i class="fas fa-phone"></i> +254 (o) 743-869-564</p>
+                    <p><i class="fas fa-envelope"></i> admissions@internationalcollege.edu</p>
+                </address>
+                
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Newsletter</h3>
+                <p>Subscribe to get updates on courses, events and more</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 NelsonFrank. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="sitemap.html">Sitemap</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

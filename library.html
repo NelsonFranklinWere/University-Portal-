@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library - Student Portal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="portal.css">
+</head>
+<body>
+    <div class="portal-container">
+        <!-- Sidebar -->
+        <aside class="portal-sidebar">
+            <div class="sidebar-header">
+                <img src="logo.jpg" alt="College Icon">
+                <h3>Student Portal</h3>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <ul>
+                    <li>
+                        <a href="portal.html">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="profile.html">
+                            <i class="fas fa-user"></i>
+                            <span>My Profile</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="courses.html">
+                            <i class="fas fa-book"></i>
+                            <span>My Courses</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="registration.html">
+                            <i class="fas fa-clipboard-list"></i>
+                            <span>Course Registration</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="grades.html">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Grades & Results</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="fees.html">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>Fee Statement</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="payment.html">
+                            <i class="fas fa-credit-card"></i>
+                            <span>Make Payment</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="timetable.html">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Timetable</span>
+                        </a>
+                    </li>
+                    <li class="active">
+                        <a href="library.html">
+                            <i class="fas fa-book-open"></i>
+                            <span>Library</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="logout.html">
+                            <i class="fas fa-sign-out-alt"></i>
+                            <span>Logout</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="portal-main">
+            <header class="portal-header">
+                <div class="header-left">
+                    <button class="sidebar-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <h2>Library</h2>
+                </div>
+                
+                <div class="header-right">
+                    <div class="notifications">
+                        <button class="notification-btn">
+                            <i class="fas fa-bell"></i>
+                            <span class="notification-count">3</span>
+                        </button>
+                    </div>
+                    <div class="user-profile">
+                        <img src="Profile.jpg" alt="Student Avatar">
+                        <span>Nelson Kimethu</span>
+                    </div>
+                </div>
+            </header>
+            
+            <div class="dashboard-content">
+                <!-- Library Summary -->
+                <div class="library-summary">
+                    <div class="summary-card">
+                        <div class="summary-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="summary-info">
+                            <h3>3</h3>
+                            <p>Books Borrowed</p>
+                        </div>
+                    </div>
+                    <div class="summary-card">
+                        <div class="summary-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="summary-info">
+                            <h3>15</h3>
+                            <p>Days Remaining</p>
+                        </div>
+                    </div>
+                    <div class="summary-card">
+                        <div class="summary-icon">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <div class="summary-info">
+                            <h3>1</h3>
+                            <p>Overdue Books</p>
+                        </div>
+                    </div>
+                    <div class="summary-card">
+                        <div class="summary-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <div class="summary-info">
+                            <h3>50,000+</h3>
+                            <p>Books Available</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Search Section -->
+                <div class="library-search">
+                    <h3>Search Library Resources</h3>
+                    <div class="search-form">
+                        <div class="search-input">
+                            <input type="text" placeholder="Search for books, journals, articles...">
+                            <button class="search-btn">
+                                <i class="fas fa-search"></i>
+                            </button>
+                        </div>
+                        <div class="search-filters">
+                            <select class="filter-select">
+                                <option value="all">All Resources</option>
+                                <option value="books">Books</option>
+                                <option value="journals">Journals</option>
+                                <option value="articles">Articles</option>
+                                <option value="ebooks">E-Books</option>
+                            </select>
+                            <select class="filter-select">
+                                <option value="all">All Subjects</option>
+                                <option value="computer-science">Computer Science</option>
+                                <option value="business">Business</option>
+                                <option value="health">Health Sciences</option>
+                                <option value="engineering">Engineering</option>
+                            </select>
+                            <button class="btn btn-outline">Advanced Search</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Borrowed Books -->
+                <div class="borrowed-books">
+                    <h3>My Borrowed Books</h3>
+                    <div class="books-list">
+                        <div class="book-item">
+                            <div class="book-cover">
+                                <img src="https://via.placeholder.com/80x120/003366/ffffff?text=CS" alt="Book Cover">
+                            </div>
+                            <div class="book-info">
+                                <h4>Introduction to Computer Science</h4>
+                                <p class="author">By John Smith</p>
+                                <p class="isbn">ISBN: 978-0123456789</p>
+                                <p class="location">Location: Computer Science Section</p>
+                            </div>
+                            <div class="book-status">
+                                <div class="due-date">
+                                    <span class="label">Due Date:</span>
+                                    <span class="date overdue">Jan 10, 2025</span>
+                                </div>
+                                <div class="fine">
+                                    <span class="label">Fine:</span>
+                                    <span class="amount">$5.00</span>
+                                </div>
+                                <div class="book-actions">
+                                    <button class="btn btn-outline">Renew</button>
+                                    <button class="btn btn-primary">Return</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="book-item">
+                            <div class="book-cover">
+                                <img src="https://via.placeholder.com/80x120/ff6600/ffffff?text=DB" alt="Book Cover">
+                            </div>
+                            <div class="book-info">
+                                <h4>Database Management Systems</h4>
+                                <p class="author">By Sarah Johnson</p>
+                                <p class="isbn">ISBN: 978-0987654321</p>
+                                <p class="location">Location: Database Section</p>
+                            </div>
+                            <div class="book-status">
+                                <div class="due-date">
+                                    <span class="label">Due Date:</span>
+                                    <span class="date">Jan 25, 2025</span>
+                                </div>
+                                <div class="fine">
+                                    <span class="label">Fine:</span>
+                                    <span class="amount">$0.00</span>
+                                </div>
+                                <div class="book-actions">
+                                    <button class="btn btn-outline">Renew</button>
+                                    <button class="btn btn-primary">Return</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="book-item">
+                            <div class="book-cover">
+                                <img src="https://via.placeholder.com/80x120/0099cc/ffffff?text=WD" alt="Book Cover">
+                            </div>
+                            <div class="book-info">
+                                <h4>Web Development Fundamentals</h4>
+                                <p class="author">By Michael Brown</p>
+                                <p class="isbn">ISBN: 978-1122334455</p>
+                                <p class="location">Location: Web Development Section</p>
+                            </div>
+                            <div class="book-status">
+                                <div class="due-date">
+                                    <span class="label">Due Date:</span>
+                                    <span class="date">Jan 30, 2025</span>
+                                </div>
+                                <div class="fine">
+                                    <span class="label">Fine:</span>
+                                    <span class="amount">$0.00</span>
+                                </div>
+                                <div class="book-actions">
+                                    <button class="btn btn-outline">Renew</button>
+                                    <button class="btn btn-primary">Return</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Recommended Books -->
+                <div class="recommended-books">
+                    <h3>Recommended for You</h3>
+                    <div class="books-grid">
+                        <div class="book-card">
+                            <div class="book-cover">
+                                <img src="https://via.placeholder.com/120x160/003366/ffffff?text=AI" alt="Book Cover">
+                                <div class="book-badge">Available</div>
+                            </div>
+                            <div class="book-details">
+                                <h4>Artificial Intelligence: A Modern Approach</h4>
+                                <p class="author">By Stuart Russell</p>
+                                <p class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span>(4.5)</span>
+                                </p>
+                                <p class="availability">Available in Library</p>
+                                <button class="btn btn-primary">Borrow</button>
+                            </div>
+                        </div>
+                        
+                        <div class="book-card">
+                            <div class="book-cover">
+                                <img src="https://via.placeholder.com/120x160/ff6600/ffffff?text=ML" alt="Book Cover">
+                                <div class="book-badge">Available</div>
+                            </div>
+                            <div class="book-details">
+                                <h4>Machine Learning Basics</h4>
+                                <p class="author">By Andrew Ng</p>
+                                <p class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>(4.8)</span>
+                                </p>
+                                <p class="availability">Available in Library</p>
+                                <button class="btn btn-primary">Borrow</button>
+                            </div>
+                        </div>
+                        
+                        <div class="book-card">
+                            <div class="book-cover">
+                                <img src="https://via.placeholder.com/120x160/0099cc/ffffff?text=CS" alt="Book Cover">
+                                <div class="book-badge">Available</div>
+                            </div>
+                            <div class="book-details">
+                                <h4>Computer Networks</h4>
+                                <p class="author">By James Kurose</p>
+                                <p class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                    <span>(4.2)</span>
+                                </p>
+                                <p class="availability">Available in Library</p>
+                                <button class="btn btn-primary">Borrow</button>
+                            </div>
+                        </div>
+                        
+                        <div class="book-card">
+                            <div class="book-cover">
+                                <img src="https://via.placeholder.com/120x160/28a745/ffffff?text=SE" alt="Book Cover">
+                                <div class="book-badge">Available</div>
+                            </div>
+                            <div class="book-details">
+                                <h4>Software Engineering Principles</h4>
+                                <p class="author">By Roger Pressman</p>
+                                <p class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>(4.6)</span>
+                                </p>
+                                <p class="availability">Available in Library</p>
+                                <button class="btn btn-primary">Borrow</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Digital Resources -->
+                <div class="digital-resources">
+                    <h3>Digital Resources</h3>
+                    <div class="resources-grid">
+                        <div class="resource-card">
+                            <div class="resource-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <div class="resource-info">
+                                <h4>Online Databases</h4>
+                                <p>Access to academic journals and research papers</p>
+                                <button class="btn btn-outline">Access</button>
+                            </div>
+                        </div>
+                        
+                        <div class="resource-card">
+                            <div class="resource-icon">
+                                <i class="fas fa-laptop"></i>
+                            </div>
+                            <div class="resource-info">
+                                <h4>E-Books Collection</h4>
+                                <p>Digital books available for online reading</p>
+                                <button class="btn btn-outline">Browse</button>
+                            </div>
+                        </div>
+                        
+                        <div class="resource-card">
+                            <div class="resource-icon">
+                                <i class="fas fa-video"></i>
+                            </div>
+                            <div class="resource-info">
+                                <h4>Video Tutorials</h4>
+                                <p>Educational videos and tutorials</p>
+                                <button class="btn btn-outline">Watch</button>
+                            </div>
+                        </div>
+                        
+                        <div class="resource-card">
+                            <div class="resource-icon">
+                                <i class="fas fa-newspaper"></i>
+                            </div>
+                            <div class="resource-info">
+                                <h4>Research Papers</h4>
+                                <p>Latest research publications and papers</p>
+                                <button class="btn btn-outline">Search</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Library Hours -->
+                <div class="library-hours">
+                    <h3>Library Hours</h3>
+                    <div class="hours-grid">
+                        <div class="hours-item">
+                            <span class="day">Monday - Friday</span>
+                            <span class="time">8:00 AM - 10:00 PM</span>
+                        </div>
+                        <div class="hours-item">
+                            <span class="day">Saturday</span>
+                            <span class="time">9:00 AM - 6:00 PM</span>
+                        </div>
+                        <div class="hours-item">
+                            <span class="day">Sunday</span>
+                            <span class="time">10:00 AM - 4:00 PM</span>
+                        </div>
+                        <div class="hours-item">
+                            <span class="day">Holidays</span>
+                            <span class="time">Closed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="portal.js"></script>
+</body>
+</html> 

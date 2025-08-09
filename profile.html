@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - Student Portal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="portal.css">
+</head>
+<body>
+    <div class="portal-container">
+        <!-- Sidebar -->
+        <aside class="portal-sidebar">
+            <div class="sidebar-header">
+                <img src="logo.jpg" alt="College Icon">
+                <h3>Student Portal</h3>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <ul>
+                    <li>
+                        <a href="portal.html">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="active">
+                        <a href="profile.html">
+                            <i class="fas fa-user"></i>
+                            <span>My Profile</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="courses.html">
+                            <i class="fas fa-book"></i>
+                            <span>My Courses</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="registration.html">
+                            <i class="fas fa-clipboard-list"></i>
+                            <span>Course Registration</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="grades.html">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Grades & Results</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="fees.html">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>Fee Statement</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="payment.html">
+                            <i class="fas fa-credit-card"></i>
+                            <span>Make Payment</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="timetable.html">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Timetable</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="library.html">
+                            <i class="fas fa-book-open"></i>
+                            <span>Library</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="logout.html">
+                            <i class="fas fa-sign-out-alt"></i>
+                            <span>Logout</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="portal-main">
+            <header class="portal-header">
+                <div class="header-left">
+                    <button class="sidebar-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <h2>My Profile</h2>
+                </div>
+                
+                <div class="header-right">
+                    <div class="notifications">
+                        <button class="notification-btn">
+                            <i class="fas fa-bell"></i>
+                            <span class="notification-count">3</span>
+                        </button>
+                    </div>
+                    <div class="user-profile">
+                        <img src="Profile.jpg" alt="Student Avatar">
+                        <span>Nelson Kimethu</span>
+                    </div>
+                </div>
+            </header>
+            
+            <div class="dashboard-content">
+                <!-- Profile Header -->
+                <div class="profile-header">
+                    <div class="profile-cover">
+                        <div class="profile-avatar">
+                            <img src="Profile.jpg" alt="Nelson Kimethu">
+                            <button class="edit-avatar">
+                                <i class="fas fa-camera"></i>
+                            </button>
+                        </div>
+                        <div class="profile-info">
+                            <h1>Nelson Kimethu</h1>
+                            <p class="student-id">Student ID: STU2024001</p>
+                            <p class="program">Diploma in Computer Science</p>
+                            <p class="year">Year 2, Semester 1</p>
+                        </div>
+                        <div class="profile-actions">
+                            <button class="btn btn-outline">Edit Profile</button>
+                            <button class="btn btn-primary">Download ID Card</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Profile Content -->
+                <div class="profile-content">
+                    <div class="profile-grid">
+                        <!-- Personal Information -->
+                        <div class="profile-section">
+                            <h3><i class="fas fa-user-circle"></i> Personal Information</h3>
+                            <div class="info-grid">
+                                <div class="info-item">
+                                    <label>Full Name</label>
+                                    <p>Nelson Kimethu</p>
+                                </div>
+                                <div class="info-item">
+                                    <label>Date of Birth</label>
+                                    <p>15 March 2000</p>
+                                </div>
+                                <div class="info-item">
+                                    <label>Gender</label>
+                                    <p>Male</p>
+                                </div>
+                                <div class="info-item">
+                                    <label>Nationality</label>
+                                    <p>Kenyan</p>
+                                </div>
+                                <div class="info-item">
+                                    <label>Email</label>
+                                    <p>nelson.kimethu@student.internationalcollege.edu</p>
+                                </div>
+                                <div class="info-item">
+                                    <label>Phone</label>
+                                    <p>+254 743 869 564</p>
+                                </div>
+                                <div class="info-item full-width">
+                                    <label>Address</label>
+                                    <p>P.O. Box 12345, Nairobi, Kenya</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Academic Information -->
+                        <div class="profile-section">
+                            <h3><i class="fas fa-graduation-cap"></i> Academic Information</h3>
+                            <div class="info-grid">
+                                <div class="info-item">
+                                    <label>Student ID</label>
+                                    <p>STU2024001</p>
+                                </div>
+                                <div class="info-item">
+                                    <label>Program</label>
+                                    <p>Diploma in Computer Science</p>
+                                </div>
+                                <div class="info-item">
+                                    <label>School</label>
+                                    <p>School of Informatics</p>
+                                </div>
+                                <div class="info-item">
+                                    <label>Year of Study</label>
+                                    <p>Year 2</p>
+                                </div>
+                                <div class="info-item">
+                                    <label>Semester</label>
+                                    <p>Semester 1</p>
+                                </div>
+                                <div class="info-item">
+                                    <label>Enrollment Date</label>
+                                    <p>September 2023</p>
+                                </div>
+                                <div class="info-item">
+                                    <label>Expected Graduation</label>
+                                    <p>June 2025</p>
+                                </div>
+                                <div class="info-item">
+                                    <label>Academic Status</label>
+                                    <p><span class="status-badge active">Active</span></p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Emergency Contact -->
+                        <div class="profile-section">
+                            <h3><i class="fas fa-phone-alt"></i> Emergency Contact</h3>
+                            <div class="info-grid">
+                                <div class="info-item">
+                                    <label>Contact Name</label>
+                                    <p>Jane Kimethu</p>
+                                </div>
+                                <div class="info-item">
+                                    <label>Relationship</label>
+                                    <p>Mother</p>
+                                </div>
+                                <div class="info-item">
+                                    <label>Phone</label>
+                                    <p>+254 700 123 456</p>
+                                </div>
+                                <div class="info-item">
+                                    <label>Email</label>
+                                    <p>jane.kimethu@email.com</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Academic Progress -->
+                        <div class="profile-section">
+                            <h3><i class="fas fa-chart-line"></i> Academic Progress</h3>
+                            <div class="progress-summary">
+                                <div class="progress-item">
+                                    <div class="progress-label">
+                                        <span>CGPA</span>
+                                        <span>3.8/4.0</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 95%"></div>
+                                    </div>
+                                </div>
+                                <div class="progress-item">
+                                    <div class="progress-label">
+                                        <span>Credits Completed</span>
+                                        <span>45/60</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 75%"></div>
+                                    </div>
+                                </div>
+                                <div class="progress-item">
+                                    <div class="progress-label">
+                                        <span>Courses Completed</span>
+                                        <span>15/20</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 75%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="portal.js"></script>
+</body>
+</html> 

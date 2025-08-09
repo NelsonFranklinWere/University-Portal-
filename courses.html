@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Courses - Student Portal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="portal.css">
+</head>
+<body>
+    <div class="portal-container">
+        <!-- Sidebar -->
+        <aside class="portal-sidebar">
+            <div class="sidebar-header">
+                <img src="logo.jpg" alt="College Icon">
+                <h3>Student Portal</h3>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <ul>
+                    <li>
+                        <a href="portal.html">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="profile.html">
+                            <i class="fas fa-user"></i>
+                            <span>My Profile</span>
+                        </a>
+                    </li>
+                    <li class="active">
+                        <a href="courses.html">
+                            <i class="fas fa-book"></i>
+                            <span>My Courses</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="registration.html">
+                            <i class="fas fa-clipboard-list"></i>
+                            <span>Course Registration</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="grades.html">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Grades & Results</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="fees.html">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>Fee Statement</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="payment.html">
+                            <i class="fas fa-credit-card"></i>
+                            <span>Make Payment</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="timetable.html">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Timetable</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="library.html">
+                            <i class="fas fa-book-open"></i>
+                            <span>Library</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="logout.html">
+                            <i class="fas fa-sign-out-alt"></i>
+                            <span>Logout</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="portal-main">
+            <header class="portal-header">
+                <div class="header-left">
+                    <button class="sidebar-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <h2>My Courses</h2>
+                </div>
+                
+                <div class="header-right">
+                    <div class="notifications">
+                        <button class="notification-btn">
+                            <i class="fas fa-bell"></i>
+                            <span class="notification-count">3</span>
+                        </button>
+                    </div>
+                    <div class="user-profile">
+                        <img src="Profile.jpg" alt="Student Avatar">
+                        <span>Nelson Kimethu</span>
+                    </div>
+                </div>
+            </header>
+            
+            <div class="dashboard-content">
+                <!-- Course Summary -->
+                <div class="course-summary">
+                    <div class="summary-card">
+                        <div class="summary-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="summary-info">
+                            <h3>5</h3>
+                            <p>Enrolled Courses</p>
+                        </div>
+                    </div>
+                    <div class="summary-card">
+                        <div class="summary-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="summary-info">
+                            <h3>18</h3>
+                            <p>Total Credits</p>
+                        </div>
+                    </div>
+                    <div class="summary-card">
+                        <div class="summary-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="summary-info">
+                            <h3>3.8</h3>
+                            <p>Current GPA</p>
+                        </div>
+                    </div>
+                    <div class="summary-card">
+                        <div class="summary-icon">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                        <div class="summary-info">
+                            <h3>3</h3>
+                            <p>Upcoming Exams</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Course Filters -->
+                <div class="course-filters">
+                    <div class="filter-group">
+                        <label>Filter by:</label>
+                        <select class="filter-select">
+                            <option value="all">All Courses</option>
+                            <option value="current">Current Semester</option>
+                            <option value="completed">Completed</option>
+                            <option value="pending">Pending</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Sort by:</label>
+                        <select class="filter-select">
+                            <option value="name">Course Name</option>
+                            <option value="progress">Progress</option>
+                            <option value="grade">Grade</option>
+                            <option value="credits">Credits</option>
+                        </select>
+                    </div>
+                    <div class="search-box">
+                        <input type="text" placeholder="Search courses...">
+                        <i class="fas fa-search"></i>
+                    </div>
+                </div>
+                
+                <!-- Course List -->
+                <div class="course-list">
+                    <!-- Course 1 -->
+                    <div class="course-card">
+                        <div class="course-header">
+                            <div class="course-info">
+                                <h3>Web Development Fundamentals</h3>
+                                <p class="course-code">CS201 - 3 Credits</p>
+                                <p class="instructor">Instructor: Dr. Wycliffe Wakoli</p>
+                            </div>
+                            <div class="course-status">
+                                <span class="status-badge active">Active</span>
+                            </div>
+                        </div>
+                        
+                        <div class="course-progress">
+                            <div class="progress-info">
+                                <span>Progress: 65%</span>
+                                <span>12/18 Lessons</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 65%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="course-details">
+                            <div class="detail-item">
+                                <i class="fas fa-calendar"></i>
+                                <span>Mon, Wed, Fri 9:00 AM - 10:30 AM</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Room 301, Computer Lab</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-star"></i>
+                                <span>Current Grade: A- (85%)</span>
+                            </div>
+                        </div>
+                        
+                        <div class="course-actions">
+                            <button class="btn btn-outline">View Materials</button>
+                            <button class="btn btn-primary">View Assignments</button>
+                            <button class="btn btn-secondary">Course Details</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Course 2 -->
+                    <div class="course-card">
+                        <div class="course-header">
+                            <div class="course-info">
+                                <h3>Database Systems</h3>
+                                <p class="course-code">CS202 - 4 Credits</p>
+                                <p class="instructor">Instructor: Prof. Sarah Muthoni</p>
+                            </div>
+                            <div class="course-status">
+                                <span class="status-badge active">Active</span>
+                            </div>
+                        </div>
+                        
+                        <div class="course-progress">
+                            <div class="progress-info">
+                                <span>Progress: 45%</span>
+                                <span>8/18 Lessons</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 45%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="course-details">
+                            <div class="detail-item">
+                                <i class="fas fa-calendar"></i>
+                                <span>Tue, Thu 11:00 AM - 12:30 PM</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Room 205, Database Lab</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-star"></i>
+                                <span>Current Grade: B+ (82%)</span>
+                            </div>
+                        </div>
+                        
+                        <div class="course-actions">
+                            <button class="btn btn-outline">View Materials</button>
+                            <button class="btn btn-primary">View Assignments</button>
+                            <button class="btn btn-secondary">Course Details</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Course 3 -->
+                    <div class="course-card">
+                        <div class="course-header">
+                            <div class="course-info">
+                                <h3>Computer Networks</h3>
+                                <p class="course-code">CS203 - 3 Credits</p>
+                                <p class="instructor">Instructor: Dr. James Ochieng</p>
+                            </div>
+                            <div class="course-status">
+                                <span class="status-badge active">Active</span>
+                            </div>
+                        </div>
+                        
+                        <div class="course-progress">
+                            <div class="progress-info">
+                                <span>Progress: 30%</span>
+                                <span>5/18 Lessons</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 30%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="course-details">
+                            <div class="detail-item">
+                                <i class="fas fa-calendar"></i>
+                                <span>Mon, Wed 2:00 PM - 3:30 PM</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Room 401, Network Lab</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-star"></i>
+                                <span>Current Grade: B (78%)</span>
+                            </div>
+                        </div>
+                        
+                        <div class="course-actions">
+                            <button class="btn btn-outline">View Materials</button>
+                            <button class="btn btn-primary">View Assignments</button>
+                            <button class="btn btn-secondary">Course Details</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Course 4 -->
+                    <div class="course-card">
+                        <div class="course-header">
+                            <div class="course-info">
+                                <h3>Software Engineering</h3>
+                                <p class="course-code">CS204 - 4 Credits</p>
+                                <p class="instructor">Instructor: Prof. Mary Wanjiku</p>
+                            </div>
+                            <div class="course-status">
+                                <span class="status-badge active">Active</span>
+                            </div>
+                        </div>
+                        
+                        <div class="course-progress">
+                            <div class="progress-info">
+                                <span>Progress: 55%</span>
+                                <span>10/18 Lessons</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 55%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="course-details">
+                            <div class="detail-item">
+                                <i class="fas fa-calendar"></i>
+                                <span>Tue, Thu 4:00 PM - 5:30 PM</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Room 302, Software Lab</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-star"></i>
+                                <span>Current Grade: A (88%)</span>
+                            </div>
+                        </div>
+                        
+                        <div class="course-actions">
+                            <button class="btn btn-outline">View Materials</button>
+                            <button class="btn btn-primary">View Assignments</button>
+                            <button class="btn btn-secondary">Course Details</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Course 5 -->
+                    <div class="course-card">
+                        <div class="course-header">
+                            <div class="course-info">
+                                <h3>Data Structures & Algorithms</h3>
+                                <p class="course-code">CS205 - 4 Credits</p>
+                                <p class="instructor">Instructor: Dr. Peter Kamau</p>
+                            </div>
+                            <div class="course-status">
+                                <span class="status-badge active">Active</span>
+                            </div>
+                        </div>
+                        
+                        <div class="course-progress">
+                            <div class="progress-info">
+                                <span>Progress: 40%</span>
+                                <span>7/18 Lessons</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 40%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="course-details">
+                            <div class="detail-item">
+                                <i class="fas fa-calendar"></i>
+                                <span>Fri 1:00 PM - 4:00 PM</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Room 303, Programming Lab</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-star"></i>
+                                <span>Current Grade: B+ (83%)</span>
+                            </div>
+                        </div>
+                        
+                        <div class="course-actions">
+                            <button class="btn btn-outline">View Materials</button>
+                            <button class="btn btn-primary">View Assignments</button>
+                            <button class="btn btn-secondary">Course Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="portal.js"></script>
+</body>
+</html> 
